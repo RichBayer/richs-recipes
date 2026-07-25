@@ -22,7 +22,7 @@ About **7 to 8 cups**, depending on evaporation.
 
 - About 3 loosely packed cups fresh common fig leaves, roughly chopped
 - 8 cups water
-- Honey, lemon, or another sweetener, optional
+- Honey, lemon, sugar, fruit compote, or another tea for blending, optional
 
 ## Preparation
 
@@ -40,7 +40,8 @@ About **7 to 8 cups**, depending on evaporation.
 4. Simmer for **8 to 10 minutes**, stirring once or twice.
 5. Turn off the heat, cover the pan, and steep for **5 minutes**.
 6. Strain through a fine-mesh strainer.
-7. Taste plain first, then add honey, lemon, or another sweetener if desired.
+7. Pour into mugs and taste plain first.
+8. Add another tea, fruit compote, sugar, honey, or lemon as desired.
 
 ## Timing
 
@@ -61,20 +62,57 @@ About **7 to 8 cups**, depending on evaporation.
 - Use within 3 days.
 - Serve hot or chilled.
 
+## First cook and tasting notes
+
+The first batch followed the brewing instructions exactly:
+
+- About 3 loosely packed cups of chopped fresh fig leaves
+- 8 cups water
+- Gentle simmer for 8 to 10 minutes
+- Covered steep for 5 minutes
+
+### Aroma
+
+- The simmering fig leaves made the house smell great.
+
+### Plain tea
+
+- The tea was not bad, but it was not especially good on its own.
+- It worked better as a base for blending with stronger or fruitier flavors.
+
+### Patrice's preferred version
+
+- Hot fig leaf tea
+- Berry compote from the Fuquay spice and tea store
+- No added sweetener
+
+Patrice really liked this combination.
+
+### Rich's preferred version
+
+- Hot fig leaf tea
+- Bigelow Green Tea with Pomegranate steeped in the mug
+- About 1 teaspoon sugar
+
+Rich preferred this combination over the plain fig leaf tea.
+
 ## What worked
 
-- Removing the stems and thick central veins should reduce bitterness and excess sap.
-- Eight cups of water is a reasonable starting point for about 3 loosely packed cups of chopped fresh leaves.
-- A short simmer followed by a covered steep extracts flavor without cooking the leaves excessively.
+- Removing the stems and thick central veins reduced excess sap and likely helped limit bitterness.
+- Eight cups of water was a workable starting point for about 3 loosely packed cups of chopped fresh leaves.
+- The exact simmer-and-steep method produced a usable tea base.
+- The leaves created a very pleasant aroma throughout the house.
+- Fruit flavors paired well with the fig tea.
+- The tea worked better blended with another tea or fruit compote than served plain.
 
 ## What to change next time
 
-Record after tasting this batch:
-
-- Whether 8 cups of water produced the preferred strength
-- Whether the simmer should stay at 8 minutes or increase to 10 minutes
-- Whether honey, lemon, or no addition tasted best
-- Whether the tea was better hot or chilled
+- Treat the fig leaf tea as a blending base rather than expecting it to stand alone.
+- Repeat Patrice's version with berry compote and no sweetener.
+- Repeat Rich's version with Bigelow Green Tea with Pomegranate and about 1 teaspoon sugar per mug.
+- Try slightly less water, such as 6 to 7 cups, to see whether a stronger fig flavor improves the plain tea.
+- Compare the current 8-to-10-minute simmer with a shorter 6-to-8-minute simmer to see whether the flavor becomes less grassy.
+- Record the amount of berry compote used per mug next time.
 
 ## Safety notes
 
