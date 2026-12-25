@@ -35,3 +35,7 @@ The source name and initial baking time of 40 minutes at 300°F (do not brown) a
 ## Practical notes (not part of original)
 
 Use softened cream cheese and beat with sugar until smooth. Mix eggs in gently. Refrigerate after cooling.
+
+## Christmas 2026 cook notes
+
+Rich reported the cupcakes were delicious. Next time, try filling the liners halfway rather than two-thirds full to leave more room for topping. This is a proposed change, not yet tested; check doneness earlier because the portions will be smaller. The original two-thirds instruction is preserved above. The second bake was intended to help dissolve the topping sugar (Rich's interpretation); graininess was not separately evaluated.
