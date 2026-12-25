@@ -1,6 +1,6 @@
 # Cream Cheese Cupcakes
 
-Source: handwritten family recipe, attributed to Jeanne Bayer (name reading tentative). Transcribed December 25, 2026.
+Source: handwritten family recipe, by Jeanne Bayer, Rich's grandmother (confirmed by Rich). Transcribed December 25, 2026.
 
 ## Ingredients
 
@@ -30,7 +30,7 @@ Source: handwritten family recipe, attributed to Jeanne Bayer (name reading tent
 
 ## Transcription notes
 
-The handwritten source is faded; source name and final baking time are best readings. Yield is not specified. Formatting standardized. Original photograph not included.
+The source name and initial baking time of 40 minutes at 300°F (do not brown) are confirmed by Rich. The second baking time after adding the topping is a tentative reading of the faded handwriting. Yield is not specified. Formatting standardized. Original photograph not included.
 
 ## Practical notes (not part of original)
 
