@@ -14,7 +14,7 @@ Source: handwritten family recipe, by Jeanne Bayer, Rich's grandmother (confirme
 - 1 cup sour cream
 - 1/4 cup sugar
 - 1/4 tsp vanilla
-- Strawberry preserves (1/4 tsp per cupcake)
+- Strawberry preserves (1/4 tsp per cupcake), or maraschino cherries as an alternative
 
 ## Instructions
 
@@ -26,11 +26,11 @@ Source: handwritten family recipe, by Jeanne Bayer, Rich's grandmother (confirme
 6. Remove from oven and cool 5 minutes.
 7. Mix together sour cream, sugar and vanilla.
 8. Spoon into cupcake hollows.
-9. Dot with 1/4 tsp strawberry preserves and return to oven for 10 minutes.
+9. Dot with 1/4 tsp strawberry preserves (or use maraschino cherries) and return to the 300°F oven for 5 minutes.
 
 ## Transcription notes
 
-The source name and initial baking time of 40 minutes at 300°F (do not brown) are confirmed by Rich. The second baking time after adding the topping is a tentative reading of the faded handwriting. Yield is not specified. Formatting standardized. Original photograph not included.
+The source name and initial baking time of 40 minutes at 300°F (do not brown) are confirmed by Rich. The original gives no second baking duration. Rich clarified that the final handwritten words refer to maraschino cherries, apparently an alternative to preserves. The 5-minute second bake is Rich's addition on December 25, 2026, not an original instruction. Yield is not specified. Formatting standardized. Original photograph not included.
 
 ## Practical notes (not part of original)
 
